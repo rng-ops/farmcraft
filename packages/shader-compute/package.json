@@ -14,7 +14,7 @@
     "@farmcraft/types": "workspace:*"
   },
   "devDependencies": {
-    "typescript": "^5.3.0",
-    "@types/node": "^20.10.0"
+    "typescript": "^6.0.2",
+    "@types/node": "^25.5.0"
   }
 }
